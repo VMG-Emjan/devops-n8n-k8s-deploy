@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Segoe UI,Arial">
+<rect width="800" height="420" rx="16" fill="#0d1b2a"/>
+<text x="30" y="45" fill="#f4c430" font-size="20" font-weight="600">Cloud-ready, plan-only Terraform</text>
+<rect x="30" y="70" width="360" height="320" rx="10" fill="#1b263b"/>
+<rect x="410" y="70" width="360" height="320" rx="10" fill="#1b263b"/>
+<text x="50" y="105" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">infra/terraform/</text>
+<text x="50" y="131" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">├ main.tf       EKS + ECR</text>
+<text x="50" y="157" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">├ variables.tf</text>
+<text x="50" y="183" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">├ outputs.tf</text>
+<text x="50" y="209" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">└ versions.tf</text>
+<text x="50" y="235" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">infra/oidc-bootstrap/</text>
+<text x="50" y="261" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">└ main.tf       GitHub OIDC</text>
+<text x="430" y="105" fill="#f4c430" font-size="14">Going live is opt-in</text>
+<text x="430" y="131" fill="#cfe1f5" font-size="14">plan → apply → evidence → destroy</text>
+<text x="430" y="157" fill="#cfe1f5" font-size="14"></text>
+<text x="430" y="183" fill="#cfe1f5" font-size="14">Recorded plan (evidence doc):</text>
+<text x="430" y="209" fill="#cfe1f5" font-size="14">55 to add, 0 change, 0 destroy</text>
+<text x="430" y="235" fill="#cfe1f5" font-size="14"></text>
+<text x="430" y="261" fill="#cfe1f5" font-size="14">Est. ~$120/mo if left running</text>
+</svg>

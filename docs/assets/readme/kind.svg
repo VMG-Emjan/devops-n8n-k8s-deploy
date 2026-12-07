@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Segoe UI,Arial">
+<rect width="800" height="420" rx="16" fill="#0d1b2a"/>
+<text x="30" y="45" fill="#f4c430" font-size="20" font-weight="600">Deploy, health-check, roll back on kind</text>
+<rect x="30" y="70" width="360" height="320" rx="10" fill="#1b263b"/>
+<rect x="410" y="70" width="360" height="320" rx="10" fill="#1b263b"/>
+<text x="50" y="105" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">$ scripts/local-deploy.sh</text>
+<text x="50" y="131" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">  build image</text>
+<text x="50" y="157" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">  kind create cluster</text>
+<text x="50" y="183" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">  helm install n8n-runner</text>
+<text x="50" y="209" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">  wait for /healthz</text>
+<text x="50" y="235" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">  helm rollback</text>
+<text x="50" y="261" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">  kind delete cluster</text>
+<text x="430" y="105" fill="#f4c430" font-size="14">Runtime proof at $0</text>
+<text x="430" y="131" fill="#cfe1f5" font-size="14">No cloud account needed.</text>
+<text x="430" y="157" fill="#cfe1f5" font-size="14">The same cycle runs in the</text>
+<text x="430" y="183" fill="#cfe1f5" font-size="14">local-k8s CI job.</text>
+<text x="430" y="209" fill="#cfe1f5" font-size="14"></text>
+<text x="430" y="235" fill="#cfe1f5" font-size="14">Evidence: docs/evidence/README.md</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Segoe UI,Arial">
+<rect width="800" height="420" rx="16" fill="#0d1b2a"/>
+<text x="30" y="45" fill="#f4c430" font-size="20" font-weight="600">DevSecOps gate on every push</text>
+<rect x="30" y="70" width="360" height="320" rx="10" fill="#1b263b"/>
+<rect x="410" y="70" width="360" height="320" rx="10" fill="#1b263b"/>
+<text x="50" y="105" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">ci.yml jobs</text>
+<text x="50" y="131" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">├ build      image → GHCR</text>
+<text x="50" y="157" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">├ sast       Semgrep</text>
+<text x="50" y="183" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">├ secret-scan gitleaks</text>
+<text x="50" y="209" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">├ iac-scan   tfsec</text>
+<text x="50" y="235" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">├ helm-policy Conftest/OPA</text>
+<text x="50" y="261" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">├ terraform  validate/plan</text>
+<text x="50" y="287" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">├ gpu-smoke</text>
+<text x="50" y="313" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">└ local-k8s  kind deploy</text>
+<text x="430" y="105" fill="#f4c430" font-size="14">What it proves</text>
+<text x="430" y="131" fill="#cfe1f5" font-size="14">Image, chart and IaC are scanned</text>
+<text x="430" y="157" fill="#cfe1f5" font-size="14">before anything is deployed.</text>
+<text x="430" y="183" fill="#cfe1f5" font-size="14"></text>
+<text x="430" y="209" fill="#cfe1f5" font-size="14">Policy: policy/kubernetes.rego</text>
+<text x="430" y="235" fill="#cfe1f5" font-size="14">(non-root, limits, probes...)</text>
+<text x="430" y="261" fill="#cfe1f5" font-size="14"></text>
+<text x="430" y="287" fill="#cfe1f5" font-size="14">Run 29726853896: 8/8 green</text>
+</svg>
